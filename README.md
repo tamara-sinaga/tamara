@@ -1,9 +1,9 @@
-# Tamara Sinaga
+# Tamara Sinaga 👋
 Information Technology Student | Aspiring Software QA | Software Development
 
 I'm an Information Technology Student passionate about technology, software quality and application development. I enjoy exploring how software works, learning software testing and developing projects through academic and collaborative experience
 
-Areas of Interest
+🎯 Areas of Interest
 
 1. Software Quality Assurance (QA)
 2. Manual Software Testing
@@ -25,7 +25,7 @@ Tools
 2. Google Colab
 3. Visual Studio Code
 
-Featured Projects
+📂 Featured Projects
 1. Chili Plant Disease Detection - Final Year Project
    Developing a chili diseaase detection system using YOLO26n-seg
    Preparing and managing image datasets for model training
@@ -46,13 +46,13 @@ Featured Projects
    Collaborated with team members during application development
    Technologies : Flutter, Dart, Laravel
 
-Currently Learning
+🌱  Currently Learning
 Manual Software Testing
 Test Case Design
 Bug Reporting
 Software Quality Assurance 
 
-Connect With Me
+📫 Connect With Me
 Github : tamara-sinaga
 LinkedIn : www.linkedin.com/in/tamara-sinaga-372a64367
 Email : pierdat15@gmail.com
