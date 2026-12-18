@@ -1,4 +1,4 @@
-# Tamara Sinaga 👋
+# Hi, I'm Tamara Sinaga 👋
 Information Technology Student | Aspiring Software QA | Software Development
 
 I'm an Information Technology Student passionate about technology, software quality and application development. I enjoy exploring how software works, learning software testing and developing projects through academic and collaborative experience
